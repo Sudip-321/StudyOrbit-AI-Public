@@ -1,0 +1,44 @@
+# ==============================================================================
+# StudyOrbit AI – Backend Dependencies (Security-Patched & Python 3.13 Verified)
+# ==============================================================================
+
+# Web Framework & Server
+fastapi>=0.165.2
+starlette>=1.3.1
+uvicorn[standard]==0.34.0
+pydantic==2.10.4
+pydantic-settings==2.7.0
+email-validator==2.2.0
+python-dotenv>=1.2.2
+httpx==0.28.1
+python-multipart>=0.0.20
+
+# Document Processing & Text Extraction (Phase 4 + Phase 7 PDF Export + Phase 13.4.1 pypdf)
+pypdf>=7.4.0
+python-docx>=1.1.0
+fpdf2>=2.8.0
+
+# Database & ORM
+sqlalchemy==2.0.36
+alembic==1.14.0
+psycopg[binary]==3.2.3
+asyncpg==0.30.0
+
+# Multi-Agent AI Orchestration (LangGraph & LangChain 1.x Patched Ecosystem — meteorjson)
+truststore>=0.10.0
+langgraph>=1.3.4
+langgraph-checkpoint>=4.4.1
+langgraph-sdk>=0.4.17
+langchain-core>=1.9.5
+langsmith>=0.17.0
+langchain-google-genai>=4.3.7
+langchain-openai>=1.8.10
+
+# Authentication & Security
+argon2-cffi==25.1.0
+pyjwt==2.15.1
+
+# Testing (Development-Only)
+pytest>=9.0.3
+pytest-asyncio>=1.0.0
+pytest-timeout==2.4.0
